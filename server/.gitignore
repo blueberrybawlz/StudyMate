@@ -1,0 +1,11 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+
+# React build files
+dist/
+
+# Logs
+*.log
